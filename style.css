@@ -25,8 +25,10 @@ main,footer{width:min(92%,1030px);margin-inline:auto}
 .cover{text-align:center;margin:clamp(52px,6vw,88px) auto 40px}
 h1,h2,h3,.intro{font-family:var(--serif);font-weight:450;color:var(--ink);text-wrap:balance}
 h1{font-size:clamp(40px,5.55vw,76px);line-height:1.035;letter-spacing:-.047em}
-.byline{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 0;font-size:17px;color:var(--muted);margin:22px auto 23px}
+.byline{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:2px 0;font-size:17px;color:var(--muted);margin:22px auto 23px}
 .byline span{white-space:nowrap}
+.contact a{display:block;width:fit-content;margin:1px auto 0;font-size:.85em;line-height:1.4;color:var(--green)}
+.contact a:hover{text-decoration:underline;text-underline-offset:3px}
 .byline span+span:before{content:"";display:inline-block;background:#859c8d;border-radius:50%;width:4px;height:4px;vertical-align:middle;margin:0 18px}
 .paper{font-weight:550;font-size:15px;display:inline-flex;gap:11px;align-items:center;padding:12px 23px;color:white;background:var(--ink);border-radius:30px;transition:background .16s}
 .paper:hover{background:var(--green)}
@@ -101,7 +103,8 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:570px){
   fieldset{grid-template-columns:1fr;gap:6px;margin:17px 0 22px}
-  .byline{max-width:300px}
+  .byline{max-width:340px;gap:8px 18px}
+  .byline .contact{flex-basis:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{header,footer,.demo-head button,.zoom:after{display:none}body{font-size:11pt}figure,.verifier,details{break-inside:avoid}section{margin-top:22px;padding-top:22px}}

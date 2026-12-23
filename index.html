@@ -19,7 +19,7 @@
 <body id="top">
 <a class="skip" href="#method">Skip to the method</a>
 <header>
-  <a class="home" href="https://srirambandi.github.io/"><img src="assets/mark.svg" width="31" height="31" alt="">Sri Rama Bandi</a>
+  <a class="home" href="https://srirambandi.github.io/"><img src="assets/mark.svg" width="31" height="31" alt="">Back to blog</a>
   <nav aria-label="Article"><a href="#method">Tasks</a><a href="#rollout">Rollout</a><a href="#reward">Reward</a></nav>
   <a class="repo" href="https://github.com/srirambandi/multiturn">GitHub <span aria-hidden="true">↗</span></a>
 </header>
@@ -27,27 +27,31 @@
   <article>
     <div class="cover">
       <h1>Reinforcement Learning with<br> Multiturn General Environment</h1>
-      <p class="byline"><span>Sri Rama Bandi</span><span>Yash Chandak</span><span>Bruno Castro da Silva</span></p>
+      <p class="byline">
+        <span class="contact">Sri Rama Bandi<a href="mailto:sbandi@umass.edu">sbandi@umass.edu</a></span>
+        <span>Yash Chandak</span>
+        <span>Bruno Castro da Silva</span>
+      </p>
       <a class="paper" href="paper.pdf" type="application/pdf" aria-label="Read the paper, methods edition, PDF">
         <svg viewBox="0 0 20 22" width="17" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 1.5h9l5 5v14H3zM12 2v5h5M6 11h8M6 15h6"/></svg>
         Read the paper <span>PDF</span>
       </a>
     </div>
-    <p class="intro">A repository often contains a working program and its tests. Can we use them to train a coding agent, even if we never saw the original request?</p>
+    <p class="intro">A repository comes with code and often with tests. Can we turn them into an RL task without knowing what the original user asked for?</p>
     <figure class="overview">
       <a class="zoom" href="assets/task.svg" aria-label="Enlarge the pipeline diagram"><img src="assets/task.svg" alt="Starting files and two requests go to the agent. The verifier receives the reference solution separately." width="1080" height="373"></a>
-      <figcaption>Set aside part of a solution. Ask the agent to restore it. Check the result.</figcaption>
+      <figcaption>The agent sees the starting files and the requests. The verifier keeps the original solution.</figcaption>
     </figure>
     <section id="method">
       <h2><span>01</span>Generating a task</h2>
-      <p>Start with a repository whose tests pass. Trace which code each test runs. A piece of behavior that can be removed and checked independently is a candidate <em>feature</em>.</p>
-      <p>In this example the first feature fills a whole file. The second is a block in another file. Two tests cover the file, one covers the block, and a fourth guards behavior that should stay unchanged.</p>
+      <p>Start with passing tests and trace the code each test runs. If removing a piece of code makes a test fail and restoring it makes the test pass again, we have a way to check a <em>feature</em>.</p>
+      <p>Here the first feature fills a file. The second is a block in another file. Two tests cover the file, one covers the block, and a fourth checks that existing behavior still works.</p>
       <figure>
         <a class="zoom" href="assets/code.svg" aria-label="Enlarge the feature selection diagram"><img loading="lazy" src="assets/code.svg" alt="Blue arrows connect three feature tests to a file and a block. The remaining test becomes a regression check." width="1080" height="518"></a>
-        <figcaption>Blue marks the code set aside. The agent receives only the starting files and the requests.</figcaption>
+        <figcaption>The two pieces in blue become two requests. The fourth test becomes a regression test.</figcaption>
       </figure>
-      <p>Restore the features in dependency order. Each feature needs a test that fails just before restoration and passes just after. Write one request per feature and check it against those tests.</p>
-      <p>For example, “return the answer” leaves a choice between <code>42</code> and <code>"42"</code>. If the test requires an integer, the request should say so. If the test insists on a particular private helper, drop that check.</p>
+      <p>If one feature depends on another, ask for the prerequisite first. For each request, check whether someone reading it could reasonably know what the tests expect.</p>
+      <p>For example, should a function return the integer <code>42</code> or the string <code>"42"</code>? If the distinction matters, put it in the request. A test that insists on a particular private helper goes too far.</p>
       <details>
         <summary>Preprocessing diagram</summary>
         <a class="zoom flow" href="assets/architecture.svg" aria-label="Enlarge the preprocessing flowchart"><img loading="lazy" src="assets/architecture.svg" alt="Run the baseline, select and verify features, review and revise requests, then assemble and solve a candidate task."></a>
@@ -55,7 +59,7 @@
     </section>
     <section id="rollout">
       <h2><span>02</span>One task, several messages</h2>
-      <p>With eight ordered requests, the user can send all eight at once or reveal them in smaller groups. Keep prerequisites first. The original code gives a reference solution at every message boundary.</p>
+      <p>Suppose we have eight requests. We can send them all at once, one at a time, or in groups. The order stays the same. After the first four requests, for example, we know what a working solution looks like with just those four features restored.</p>
       <figure>
         <a class="zoom" href="assets/grouping.svg" aria-label="Enlarge the message grouping diagram"><img loading="lazy" src="assets/grouping.svg" alt="Eight requests grouped into one, two, four or eight messages, preserving their order." width="1080" height="219"></a>
         <figcaption>Each bubble is a user message. Each number is a request.</figcaption>
@@ -63,7 +67,7 @@
       <p>A <em>rollout</em> is one attempt at a task. A scripted user sends the next message when the agent replies without calling a tool. The same files and conversation carry over, so a later edit can build on earlier work or break it.</p>
       <figure>
         <a class="zoom" href="assets/rollout.svg" aria-label="Enlarge the six-frame rollout"><img loading="lazy" src="assets/rollout.svg" alt="The user requests a file and then a block. The agent's orange edits fill each gap. The verifier restores the tests. One file test fails." width="1080" height="364"></a>
-        <figcaption>Back to the two features. Orange marks the agent’s edits. The last frame shows the tests.</figcaption>
+        <figcaption>In the two-feature example, the agent restores the file first, then the block. Orange marks its edits.</figcaption>
       </figure>
       <details>
         <summary>Rollout and verification diagram</summary>
@@ -72,11 +76,12 @@
     </section>
     <section id="reward">
       <h2><span>03</span>Computing the reward</h2>
-      <p>The file fails one of its two tests. The block passes, and the existing behavior still works. Three tests pass out of four, yet only one of the two features is complete.</p>
-      <p>Each feature earns credit only when <em>all</em> its tests pass. Multiply the fraction of complete features by the fraction of passing regression tests.</p>
+      <p>Three of the four tests pass. Why is the reward ½?</p>
+      <p>The block passes its test. The file passes only one of its two tests, so just one feature is complete. The regression test passes, giving a reward of ½ × 1 = ½.</p>
+      <p>In general, multiply the fraction of features that pass <em>all</em> their tests by the fraction of regression tests that pass.</p>
       <form class="verifier" id="verifier">
         <div class="demo-head"><h3>Grade the edits</h3><button type="reset">Reset</button></div>
-        <p id="help">Check or uncheck a test to change its result.</p>
+        <p id="help">Try passing the second test, then failing the regression test.</p>
         <fieldset aria-describedby="help">
           <legend class="sr-only">Passing tests</legend>
           <label><input type="checkbox" name="file1" checked> File <span>Test 1</span></label>
@@ -91,7 +96,7 @@
         </output>
         <noscript>The initial example gives a reward of one half. Enable JavaScript to change the test results.</noscript>
       </form>
-      <p>The same tests can measure progress between messages. At the end of the rollout, rerun every check on the final workspace. That score accounts for earlier features that a later edit may have broken.</p>
+      <p>A later edit can break a feature that worked earlier. Checking after each message tells us when it broke. Rerunning all the tests at the end gives the final reward.</p>
     </section>
   </article>
 </main>
