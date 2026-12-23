@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="219" viewBox="0 0 1080 219"><title>Every row preserves the same eight requests. A speech bubble denotes one message.</title><g font-family="Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="148" y="30" font-weight="600" text-anchor="end" font-size="21" fill="#182938">1 message</text>
+<path d="M188.0 4h860.0q8 0 8 8v20q0 8 -8 8H217.0l-13 9v-9H188.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<text x="229.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">1</text>
+<text x="340.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">2</text>
+<text x="451.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">3</text>
+<text x="562.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">4</text>
+<text x="673.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">5</text>
+<text x="784.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">6</text>
+<text x="895.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">7</text>
+<text x="1006.5" y="29" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">8</text>
+<text x="148" y="85" font-weight="600" text-anchor="end" font-size="21" fill="#182938">2 messages</text>
+<path d="M188.0 59h416.0q8 0 8 8v20q0 8 -8 8H217.0l-13 9v-9H188.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M632.0 59h416.0q8 0 8 8v20q0 8 -8 8H661.0l-13 9v-9H632.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<text x="229.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">1</text>
+<text x="340.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">2</text>
+<text x="451.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">3</text>
+<text x="562.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">4</text>
+<text x="673.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">5</text>
+<text x="784.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">6</text>
+<text x="895.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">7</text>
+<text x="1006.5" y="84" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">8</text>
+<text x="148" y="140" font-weight="600" text-anchor="end" font-size="21" fill="#182938">4 messages</text>
+<path d="M188.0 114h194.0q8 0 8 8v20q0 8 -8 8H217.0l-13 9v-9H188.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M410.0 114h194.0q8 0 8 8v20q0 8 -8 8H439.0l-13 9v-9H410.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M632.0 114h194.0q8 0 8 8v20q0 8 -8 8H661.0l-13 9v-9H632.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M854.0 114h194.0q8 0 8 8v20q0 8 -8 8H883.0l-13 9v-9H854.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<text x="229.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">1</text>
+<text x="340.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">2</text>
+<text x="451.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">3</text>
+<text x="562.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">4</text>
+<text x="673.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">5</text>
+<text x="784.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">6</text>
+<text x="895.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">7</text>
+<text x="1006.5" y="139" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">8</text>
+<text x="148" y="195" font-weight="600" text-anchor="end" font-size="21" fill="#182938">8 messages</text>
+<path d="M188.0 169h83.0q8 0 8 8v20q0 8 -8 8H217.0l-13 9v-9H188.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M299.0 169h83.0q8 0 8 8v20q0 8 -8 8H328.0l-13 9v-9H299.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M410.0 169h83.0q8 0 8 8v20q0 8 -8 8H439.0l-13 9v-9H410.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M521.0 169h83.0q8 0 8 8v20q0 8 -8 8H550.0l-13 9v-9H521.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M632.0 169h83.0q8 0 8 8v20q0 8 -8 8H661.0l-13 9v-9H632.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M743.0 169h83.0q8 0 8 8v20q0 8 -8 8H772.0l-13 9v-9H743.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M854.0 169h83.0q8 0 8 8v20q0 8 -8 8H883.0l-13 9v-9H854.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<path d="M965.0 169h83.0q8 0 8 8v20q0 8 -8 8H994.0l-13 9v-9H965.0q-8 0 -8 -8v-20q0 -8 8 -8Z" stroke="#2D63B6" stroke-width="1.65" fill="#EAF2FF" />
+<text x="229.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">1</text>
+<text x="340.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">2</text>
+<text x="451.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">3</text>
+<text x="562.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">4</text>
+<text x="673.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">5</text>
+<text x="784.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">6</text>
+<text x="895.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">7</text>
+<text x="1006.5" y="194" font-weight="600" text-anchor="middle" font-size="21" fill="#2D63B6">8</text></g></svg>
