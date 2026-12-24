@@ -1,6 +1,6 @@
 # Reinforcement Learning with Multiturn General Environment
 
-[Read the project page](https://srirambandi.github.io/multiturn/) · [Methods paper](paper.pdf)
+[Read the project page](https://srirambandi.github.io/multiturn/) · [Read the paper](paper.pdf)
 
 Follow a repository through feature selection, request generation, rollout and verification. The interactive example uses four tests to grade two features.
 
